@@ -1,0 +1,9 @@
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+__pycache__/
+*.pyc
+*.pyo
+.env
